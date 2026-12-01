@@ -23,20 +23,37 @@ gh_issue: "https://github.com/laraxot/theme_three_fila5/issues/7"
 gh_discussion: "https://github.com/laraxot/theme_three_fila5/discussions/8"
 related_repo_remote: "laraxot/theme_three_fila5"
 related:
-  - ../scopo.md
+  - ../../README.md
   - ../../../One/docs/scopo.md
   - ../../../Zero/docs/scopo.md
   - ../../../../Modules/UI/docs/scopo.md
 ---
-
 # Story 0.1: Decidere — archiviare Theme Three o completarlo
+
+## Context and Problem Statement
+
+Problema e obiettivo sono descritti nel Decision Outcome (migrazione automatica a MADR).
+
+## Decision Drivers
+
+- Richiesta utente / acceptance criteria della story
+- Vincoli BMAD, second brain, Pest gate e dati sacri
+
+## Considered Options
+
+- Status quo (non fare)
+- Implementare come descritto nel Decision Outcome
+
+## Decision Outcome
+
+Scelta: **implementare**, perché i driver sopra.
 
 ## Contesto
 
 Sostituisce l'epics stub `docs/epics/three-epics-and-stories.md` (Epic 1 "Base Theme
 Structure", Epic 2 "Component Library", 3 story con AC mai spuntate): quelle story
 presuppongono che Three vada completato, ma nessuna decisione in tal senso è mai stata
-presa, e l'analisi in [`docs/scopo.md`](../scopo.md) (2026-09-02) pende verso
+presa, e l'analisi in [`docs/scopo.md`](../../README.md) (ora sintetizzata nel README docs) (2026-09-02) pende verso
 l'archiviazione. Scrivere story di implementazione prima di questa decisione avrebbe
 fatto costruire codice su un tema che potrebbe sparire.
 
@@ -129,3 +146,13 @@ resta bloccata, in attesa di maintainer.
 
 Nessun impatto sugli Acceptance Criteria: la decisione umana (archiviare/completare)
 resta l'unico sblocco. Story lasciata `status: blocked`.
+
+
+### Consequences
+
+- Buono, perché chiude il gap descritto nel Context
+- Cattivo, perché richiede write-back docs, lock e quality gate
+
+### Confirmation
+
+Aggiungere prova ripetibile (Pest exit code + conteggio, PHPStan, o skip host documentato).
