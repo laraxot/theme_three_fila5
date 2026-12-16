@@ -20,11 +20,7 @@ merged_from:
 Three oggi **non e' un tema funzionante**: e' un repo con un solo file Blade, identico a quello
 di One e Zero, che nessuna configurazione seleziona. Lo scopo non si deduce dal codice: va
 **deciso** (archiviare o completare) — story
-<<<<<<< HEAD
 [0.1.archive-or-complete-decision](stories/0001-archive-or-complete-decision.story.md)
-=======
-[0.1.archive-or-complete-decision](./bmad/stories/0.1.archive-or-complete-decision.story.md)
->>>>>>> laraxot/dev
 (`blocked`, attende il maintainer; issue `laraxot/theme_three_fila5#7`, discussion `#8`).
 
 ## Evidenza (verificata 2026-11-25)

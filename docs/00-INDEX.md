@@ -15,8 +15,4 @@ qmd: "theme three indice mappa argomenti documentazione"
 - [CHANGELOG.md](./CHANGELOG.md) — cambi della documentazione
 - [adr/README.md](./adr/README.md) · [adr/index.md](./adr/index.md) — ADR (nessuno)
 - [contracts/README.md](./contracts/README.md) · [contracts/index.md](./contracts/index.md) — contratti (nessuno)
-<<<<<<< HEAD
 - [stories/](./stories/) — story BMAD (0.1 decisione archiviare/completare, docs-organization, docs-zen-conventions, docs-topic-synthesis)
-=======
-- [bmad/stories/](./bmad/stories/) — story BMAD (0.1 decisione archiviare/completare, docs-organization, docs-zen-conventions, docs-topic-synthesis)
->>>>>>> laraxot/dev

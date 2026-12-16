@@ -36,11 +36,7 @@ sono il punteggio di un solo file. Il censimento di progetto su omonimi e corpi 
 ## Cosa manca per "completo"
 
 Non e' un problema di qualita' ma di esistenza: il completamento dipende dalla decisione della
-<<<<<<< HEAD
 story [0.1](stories/0001-archive-or-complete-decision.story.md). Se si completa: test sui
-=======
-story [0.1](./bmad/stories/0.1.archive-or-complete-decision.story.md). Se si completa: test sui
->>>>>>> laraxot/dev
 percorsi che si rompono, coverage misurata, `theme.json` registrabile.
 
 ## Come rifare le misure
