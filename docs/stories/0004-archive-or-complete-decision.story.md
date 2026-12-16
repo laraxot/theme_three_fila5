@@ -23,7 +23,7 @@ gh_issue: "https://github.com/laraxot/theme_three_fila5/issues/7"
 gh_discussion: "https://github.com/laraxot/theme_three_fila5/discussions/8"
 related_repo_remote: "laraxot/theme_three_fila5"
 related:
-  - ../../README.md
+  - ../README.md
   - ../../../One/docs/scopo.md
   - ../../../Zero/docs/scopo.md
   - ../../../../Modules/UI/docs/scopo.md
@@ -53,7 +53,7 @@ Scelta: **implementare**, perché i driver sopra.
 Sostituisce l'epics stub `docs/epics/three-epics-and-stories.md` (Epic 1 "Base Theme
 Structure", Epic 2 "Component Library", 3 story con AC mai spuntate): quelle story
 presuppongono che Three vada completato, ma nessuna decisione in tal senso è mai stata
-presa, e l'analisi in [`docs/scopo.md`](../../README.md) (ora sintetizzata nel README docs) (2026-09-02) pende verso
+presa, e l'analisi in [`docs/scopo.md`](../README.md) (ora sintetizzata nel README docs) (2026-09-02) pende verso
 l'archiviazione. Scrivere story di implementazione prima di questa decisione avrebbe
 fatto costruire codice su un tema che potrebbe sparire.
 
